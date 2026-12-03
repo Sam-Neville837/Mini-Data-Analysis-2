@@ -1,0 +1,5 @@
+subject_sex,relationship_quality_binary,prop
+female,bad,0.02735042735042735
+female,good,0.9726495726495726
+male,bad,0.02288021534320323
+male,good,0.9771197846567967
