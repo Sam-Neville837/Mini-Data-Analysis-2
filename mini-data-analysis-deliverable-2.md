@@ -110,6 +110,22 @@ readable x and y column names
 
 ``` r
 hcmst_clean |>
+  ggplot(aes(x=relationship_duration)) +
+  geom_histogram(bins=20, color="orange") +
+  labs(
+    title = "Spread of Relationship Duration",
+    x = "Relationship Duration",
+    y = "Number of Respondants"
+  )
+```
+
+    Warning: Removed 35 rows containing non-finite outside the scale range
+    (`stat_bin()`).
+
+![](mini-data-analysis-deliverable-2_files/figure-commonmark/unnamed-chunk-3-1.png)
+
+``` r
+hcmst_clean |>
     ggplot(aes(x=relationship_quality, fill = subject_sex)) +
     geom_bar(position= "dodge") +
     labs(title = "Reported Relationship Quality by Men and Women",
@@ -117,7 +133,7 @@ hcmst_clean |>
     y = "Number of Responses")
 ```
 
-![](mini-data-analysis-deliverable-2_files/figure-commonmark/unnamed-chunk-3-1.png)
+![](mini-data-analysis-deliverable-2_files/figure-commonmark/unnamed-chunk-3-2.png)
 
 <!----------------------------------------------------------------------------->
 
@@ -199,7 +215,7 @@ differences in the proportion of respondents that reported a
 relationship quality of each category changes as the relationship
 quality improves. For example, there are slightly more female
 respondents that said that they had a very poor relationship quality,
-but at the other extreme, there were far more men that reported and
+but at the other extreme, there were more men that reported and
 excellent relationship quality than there were women. This graph also
 does a good job of showing the differences between the two sexes in the
 different categories. Some, such as poor, the proportion of respondents
@@ -264,16 +280,16 @@ null_distribution
     # A tibble: 1,000 × 2
        replicate     stat
            <int>    <dbl>
-     1         1 -0.00470
-     2         2  0.00141
-     3         3 -0.0169 
-     4         4 -0.00470
-     5         5 -0.00164
-     6         6  0.00141
-     7         7  0.00447
-     8         8  0.00141
-     9         9  0.0136 
-    10        10  0.00141
+     1         1  0.0106 
+     2         2  0.0106 
+     3         3  0.00753
+     4         4  0.0136 
+     5         5  0.00753
+     6         6 -0.00470
+     7         7 -0.0261 
+     8         8  0.00753
+     9         9 -0.00470
+    10        10  0.0136 
     # ℹ 990 more rows
 
 ``` r
@@ -316,7 +332,7 @@ null_distribution |>
     # A tibble: 1 × 1
       p_value
         <dbl>
-    1   0.702
+    1   0.776
 
 <!----------------------------------------------------------------------------->
 
@@ -376,16 +392,16 @@ null_distribution_loaded
     # A tibble: 1,000 × 2
        replicate     stat
            <int>    <dbl>
-     1         1 -0.00470
-     2         2  0.00141
-     3         3 -0.0169 
-     4         4 -0.00470
-     5         5 -0.00164
-     6         6  0.00141
-     7         7  0.00447
-     8         8  0.00141
-     9         9  0.0136 
-    10        10  0.00141
+     1         1  0.0106 
+     2         2  0.0106 
+     3         3  0.00753
+     4         4  0.0136 
+     5         5  0.00753
+     6         6 -0.00470
+     7         7 -0.0261 
+     8         8  0.00753
+     9         9 -0.00470
+    10        10  0.0136 
     # ℹ 990 more rows
 
 <!----------------------------------------------------------------------------->
