@@ -1,6 +1,7 @@
 ---
 title: "Mini Data-Analysis: Deliverable 2"
 format: gfm
+name: "Sam Neville"
 ---
 
 Total points available: 61
