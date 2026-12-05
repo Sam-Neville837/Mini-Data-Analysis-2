@@ -91,6 +91,15 @@ Clearly label the variable that is being plotted in each plot. Make sure the out
 <!-------------------------- Start your work below ---------------------------->
 ```{r}
 hcmst_clean |>
+  ggplot(aes(x=relationship_duration)) +
+  geom_histogram(bins=20, color="orange") +
+  labs(
+    title = "Spread of Relationship Duration",
+    x = "Relationship Duration",
+    y = "Number of Respondants"
+  )
+
+hcmst_clean |>
     ggplot(aes(x=relationship_quality, fill = subject_sex)) +
     geom_bar(position= "dodge") +
     labs(title = "Reported Relationship Quality by Men and Women",
@@ -155,7 +164,7 @@ hcmst_clean |>
 ```
 
 
-Discussion: This helps us answer the question of if there is a difference in reported relationship quality based on sex. We can see the differences in the proportion of respondents that reported a relationship quality of each category changes as the relationship quality improves. For example, there are slightly more female respondents that said that they had a very poor relationship quality, but at the other extreme, there were far more men that reported and excellent relationship quality than there were women. This graph also does a good job of showing the differences between the two sexes in the different categories. Some, such as poor, the proportion of respondents is nearly the same for men and women, but others, such as excellent, the proportions are very different.
+Discussion: This helps us answer the question of if there is a difference in reported relationship quality based on sex. We can see the differences in the proportion of respondents that reported a relationship quality of each category changes as the relationship quality improves. For example, there are slightly more female respondents that said that they had a very poor relationship quality, but at the other extreme, there were more men that reported and excellent relationship quality than there were women. This graph also does a good job of showing the differences between the two sexes in the different categories. Some, such as poor, the proportion of respondents is nearly the same for men and women, but others, such as excellent, the proportions are very different.
 
 **Secondary Question:**
 
