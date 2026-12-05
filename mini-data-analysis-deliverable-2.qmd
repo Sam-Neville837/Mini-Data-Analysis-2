@@ -96,7 +96,7 @@ hcmst_clean |>
   geom_histogram(bins=20, color="orange") +
   labs(
     title = "Spread of Relationship Duration",
-    x = "Relationship Duration",
+    x = "Relationship Duration (years)",
     y = "Number of Respondants"
   )
 
